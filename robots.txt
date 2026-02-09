@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /go
+Disallow: /lp
+
+Sitemap: https://luckyharbor.pages.dev/sitemap.xml
